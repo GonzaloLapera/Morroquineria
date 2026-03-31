@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marroquinería Artesanal - [Nombre del Emprendimiento]</title>
+  <meta name="description" content="Bolsos, mochilas, riñoneras y porta termos artesanales hechos a mano con cuero y materiales naturales." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#faf7f3;
+      --accent:#8b5e3c;
+      --muted:#6b6b6b;
+      --card:#fff;
+      --radius:10px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto; background:var(--bg); color:#222; -webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(180deg, rgba(139,94,60,0.06), transparent); padding:28px 16px; position:sticky; top:0; backdrop-filter:blur(4px); z-index:10}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#b07756);display:flex;align-items:center;justify-content:center;color:white;font-weight:600;font-family:Playfair Display,serif;font-size:18px}
+    nav{margin-left:auto}
+    nav a{margin:0 8px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:36px 0}
+    .hero-inner{display:flex;flex-direction:column;gap:12px}
+    h1{font-family:Playfair Display,serif;margin:0;font-size:32px;color:var(--accent)}
+    p.lead{margin:0;color:var(--muted);max-width:680px}
+    .cta{display:inline-block;margin-top:8px;padding:10px 16px;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:600}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:14px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(20,20,20,0.06);display:flex;flex-direction:column;gap:10px}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .card h3{margin:0;font-size:18px;color:var(--accent)}
+    .price{color:var(--muted);font-weight:600}
+    section{padding:24px 0}
+    .about{display:flex;gap:18px;align-items:center}
+    .about img{width:320px;height:220px;object-fit:cover;border-radius:12px}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    footer{padding:20px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(0,0,0,0.04);margin-top:20px}
+    form{display:flex;flex-direction:column;gap:8px}
+    input,textarea{padding:10px;border:1px solid rgba(0,0,0,0.08);border-radius:8px;font-size:14px}
+    button{padding:10px 12px;background:var(--accent);color:white;border:0;border-radius:8px;font-weight:700;cursor:pointer}
